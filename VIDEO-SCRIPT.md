@@ -30,6 +30,6 @@ Aksi layar: kembali ke header; tampilkan kartu penutup dengan nama app + link re
 
 ---
 ## Yang diisi setelah deploy/push
-- Live app URL: (isi setelah deploy static site)
-- GitHub repo: (isi setelah push — akun syahruali24)
+- Live app URL: https://syahruali24.github.io/tailradar/ (GitHub Pages, branch gh-pages — terverifikasi live 6 Des ~11:47 WIB, index + bundle HTTP 200)
+- GitHub repo: https://github.com/syahruali24/tailradar (publik, commit 9389d14)
 - Akun X untuk tag di deskripsi video: @alvinramadhan67
