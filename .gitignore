@@ -1,0 +1,9 @@
+node_modules
+dist
+.npm-cache
+.npm-logs
+.env
+.env.*
+!.env.example
+codex-build.log
+codex-fix.log
