@@ -7,3 +7,4 @@ dist
 !.env.example
 codex-build.log
 codex-fix.log
+tsconfig.tsbuildinfo
